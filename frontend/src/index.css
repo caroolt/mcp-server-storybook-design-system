@@ -1,0 +1,12 @@
+@import 'tailwindcss';
+
+/* Dark theme base styles */
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a 0%, #581c87 50%, #0f172a 100%);
+  color: #f1f5f9;
+  min-height: 100vh;
+}
